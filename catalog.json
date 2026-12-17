@@ -1,0 +1,173 @@
+{
+  "combinedLive": false,
+  "sessions": [
+    {
+      "id": "197",
+      "camp": "2026 Boys Soccer Winter Combine",
+      "sport": "Soccer",
+      "season": "2026 Winter Soccer",
+      "start": "2026-12-19",
+      "finish": "2026-12-19"
+    },
+    {
+      "id": "200",
+      "camp": "2026 Winter Tennis Camp 1",
+      "sport": "Tennis",
+      "season": "2026 Winter Tennis",
+      "start": "2026-12-19",
+      "finish": "2026-12-23"
+    },
+    {
+      "id": "195",
+      "camp": "Boys Lacrosse High School & Prospect Winter Camps - Grades 9-12",
+      "sport": "Lacrosse",
+      "season": "Winter LAX",
+      "start": "2026-12-21",
+      "finish": "2026-12-22"
+    },
+    {
+      "id": "208",
+      "camp": "Boys Lacrosse Winter Skills Camp - Grades K-8",
+      "sport": "Lacrosse",
+      "season": "Winter LAX",
+      "start": "2026-12-21",
+      "finish": "2026-12-22"
+    },
+    {
+      "id": "224",
+      "camp": "2026 Winter Soccer Friendlies",
+      "sport": "Soccer",
+      "season": "2026 Winter Soccer",
+      "start": "2026-12-23",
+      "finish": "2026-12-23"
+    },
+    {
+      "id": "201",
+      "camp": "2026 Winter Tennis Camp 2",
+      "sport": "Tennis",
+      "season": "2026 Winter Tennis",
+      "start": "2026-12-28",
+      "finish": "2026-12-31"
+    },
+    {
+      "id": "206",
+      "camp": "Distance Running Winter Camp",
+      "sport": "Cross Country",
+      "season": "Distance Running Winter Camp",
+      "start": "2026-12-28",
+      "finish": "2026-12-29"
+    },
+    {
+      "id": "204",
+      "camp": "Winter Youth Baseball Skills Camp",
+      "sport": "Baseball",
+      "season": "2026 Winter Baseball",
+      "start": "2026-12-28",
+      "finish": "2026-12-28"
+    },
+    {
+      "id": "209",
+      "camp": "High School Baseball Winter Showcase - BOTH sessions (Hitting AND Defense)",
+      "sport": "Baseball",
+      "season": "2026 Winter Baseball",
+      "start": "2026-12-29",
+      "finish": "2026-12-29"
+    },
+    {
+      "id": "205",
+      "camp": "High School Baseball Winter Showcase - Defense Session ONLY",
+      "sport": "Baseball",
+      "season": "2026 Winter Baseball",
+      "start": "2026-12-29",
+      "finish": "2026-12-29"
+    },
+    {
+      "id": "194",
+      "camp": "Softball Winter Prospect Camp",
+      "sport": "Softball",
+      "season": "Winter Softball Camp",
+      "start": "2027-01-02",
+      "finish": "2027-01-02"
+    },
+    {
+      "id": "212",
+      "camp": "Girls Lacrosse Winter Clinic Monday AND Tuesday",
+      "sport": "Lacrosse",
+      "season": "Winter LAX",
+      "start": "2027-01-04",
+      "finish": "2027-01-05"
+    },
+    {
+      "id": "196",
+      "camp": "Girls Lacrosse Winter Clinic Monday OR Tuesday",
+      "sport": "Lacrosse",
+      "season": "Winter LAX",
+      "start": "2027-01-04",
+      "finish": "2027-01-05"
+    },
+    {
+      "id": "203",
+      "camp": "Golf 2 Winter Camp",
+      "sport": "Golf",
+      "season": "Winter Golf Camp",
+      "start": "2027-01-04",
+      "finish": "2027-01-06"
+    },
+    {
+      "id": "221",
+      "camp": "January Softball Pitching Clinic - 6:00-7:00",
+      "sport": "Softball",
+      "season": "January Softball Pitching Clinics",
+      "start": "2027-01-04",
+      "finish": "2027-01-25"
+    },
+    {
+      "id": "220",
+      "camp": "January Softball Pitching Clinic - 7:00-8:00",
+      "sport": "Softball",
+      "season": "January Softball Pitching Clinics",
+      "start": "2027-01-04",
+      "finish": "2027-01-25"
+    },
+    {
+      "id": "223",
+      "camp": "Lacrosse Strength and Conditioning",
+      "sport": "Lacrosse",
+      "season": "Winter LAX",
+      "start": "2027-01-04",
+      "finish": "2027-02-12"
+    },
+    {
+      "id": "213",
+      "camp": "2027 Winter Discus Clinic 1 - Track & Field",
+      "sport": "Track and Field",
+      "season": "Track & Field Throwing Clinics",
+      "start": "2027-01-11",
+      "finish": "2027-02-17"
+    },
+    {
+      "id": "214",
+      "camp": "2027 Winter Javelin Clinic 1 - Track & Field",
+      "sport": "Track and Field",
+      "season": "Track & Field Throwing Clinics",
+      "start": "2027-01-11",
+      "finish": "2027-02-17"
+    },
+    {
+      "id": "215",
+      "camp": "2027 Winter Shot Put Clinic 1 - Track & Field",
+      "sport": "Track and Field",
+      "season": "Track & Field Throwing Clinics",
+      "start": "2027-01-11",
+      "finish": "2027-02-17"
+    },
+    {
+      "id": "199",
+      "camp": "2027 Cougarette Spring Intensive",
+      "sport": "Cougarette",
+      "season": "2027 Spring Cougarette",
+      "start": "2027-02-27",
+      "finish": "2027-02-27"
+    }
+  ]
+}
