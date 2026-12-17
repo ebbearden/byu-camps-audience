@@ -31,7 +31,7 @@ function change(){
 function statusChange(type){
  if(!catalog.length)return
  reg=type
- $('diet').value='';$('diet').disabled=type==='waitlist'
+ $('diet').value='';$('diet').disabled=type==='waitlist'||typeof snapshot.combinedLive!=='boolean'
  for(const id of ['standard','waitlist'])$(id).setAttribute('aria-pressed',id===reg)
  $('housing').value='';$('housing').disabled=reg==='waitlist'
  put('hint',reg==='waitlist'?'Housing filters apply only to enrolled campers.':'Housing and camp waitlists are separate.')
@@ -40,18 +40,19 @@ function statusChange(type){
 function render(){
  if(!catalog.length)return
  const h=val('housing'),id=val('camp'),row=catalog.find(r=>r.id===id)
- const d=val('diet')
+ const rows=catalog.filter(r=>r.id===id&&r.reg===reg&&(h||'all')===r.housing)
+ const d=val('diet'),pending=d&&h&&!snapshot.combinedLive
+ const n=rows.reduce((a,r)=>a+r[d?d+'Parents':'parents']*1,0),m=rows.reduce((a,r)=>a+r[d?d+'Campers':'campers']*1,0)
  put('dietHint',reg==='waitlist'?'Dietary filters apply only to enrolled campers.':d==='no'?'Includes blank responses. This does not confirm that a camper has no allergies.':d==='yes'?'Includes food allergies and special diets.':'Choose a group to narrow the audience.')
- put('count',reg==='waitlist'?'Waitlist':'Enrolled')
+ put('count',n);put('matches',m);put('dupes',m-n)
  const group=reg==='waitlist'?'Camp waitlist':({standard:'Enrolled with confirmed housing',waitlist:'Enrolled on the housing waitlist',none:'Enrolled without housing'}[h]||'All enrolled campers')
  put('description',group+(d?' · '+$('diet').selectedOptions[0].textContent:'')+' · '+row.camp)
-
+ put('source','Snapshot · '+new Date(snapshot.asOf).toLocaleString('en-US',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Denver'})+' MT'+(Date.now()-Date.parse(snapshot.asOf)>30*3600000?' · Refresh overdue':''))
  const tag=d?'SC:ACTIVE:ENROLLED:'+(h?'CAMP_HOUSING_DIETARY:'+id+':'+h.toUpperCase():'CAMP_DIETARY:'+id)+':'+(d==='yes'?'Y':'N'):reg==='waitlist'?'SC:ACTIVE:WAITLIST:CAMP:'+id:'SC:ACTIVE:ENROLLED:'+(h?'CAMP_HOUSING_TYPE:'+id+':'+h.toUpperCase():'CAMP:'+id)
  const expired=row.finish<new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Denver'}).format(new Date())
  put('tag',tag)
- const pending=d&&h&&!combinedLive
- $('copy').disabled=!!(expired||pending)
- put('instructions',expired?'This camp has ended. Choose an active session.':pending?'Preview only. Wait for the first completed housing and dietary sync before using this tag.':'Select this exact tag in the Sports Camps audience. If the tag is missing, check the sync before sending.'+(d&&h?' Use only the combined tag to keep siblings in the correct housing group.':''))
+ $('copy').disabled=!!(expired||pending||d&&!n)
+ put('instructions',expired?'This camp has ended. Choose an active session.':pending?'Preview only. Wait for the first completed daily tag sync before using this combination.':d&&!n?'No matches in the snapshot. Check again after the next sync.':d?'Use only this tag. A family is counted as reported if any enrolled camper in the selected group has a reported restriction.':(n?'Select this exact tag in the Sports Camps audience.':'No matches in the snapshot. Verify the tag and current registrations before using it.')+(reg==='waitlist'?' Check the Operational preference group before sending.':h?' This tag already includes the camp and enrollment status.':''))
  put('feedback','')
 }
 $('copy').onclick=async()=>{
@@ -62,13 +63,13 @@ $('season').onchange=sports;$('sport').onchange=camps;$('camp').onchange=change;
 for(const k of ['standard','waitlist'])$(k).onclick=()=>statusChange(k)
 $('reset').onclick=reset
 
-let catalog=[],combinedLive=false
+let catalog=[],snapshot
 $('reset').disabled=$('copy').disabled=true
-fetch('./catalog.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(list=>{
+fetch('./catalog.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Denver'}).format(new Date())
- combinedLive=list.combinedLive===true
- catalog=list.sessions.filter(r=>r.finish>=today)
+ snapshot=data
+ catalog=data.rows.filter(r=>r.finish>=today)
  if(!catalog.length)throw Error()
  $('reset').disabled=false
  reset()
-}).catch(()=>{put('dates','No active sessions loaded. Refresh or check the camp catalog.');document.querySelectorAll('main button,main select').forEach(el=>el.disabled=true)})
+}).catch(()=>{put('count','—');put('dates','No active sessions loaded. Refresh or check the camp catalog.');document.querySelectorAll('main button,main select').forEach(el=>el.disabled=true)})
