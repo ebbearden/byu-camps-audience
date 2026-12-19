@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T02:15:22.021Z",
+  "asOf": "2026-12-19T02:15:52.020Z",
   "combinedLive": true,
   "rows": [
     {
@@ -11,12 +11,12 @@
       "finish": "2026-12-19",
       "reg": "standard",
       "housing": "all",
-      "parents": 66,
-      "campers": 67,
+      "parents": 64,
+      "campers": 65,
       "yesParents": 6,
-      "noParents": 60,
+      "noParents": 58,
       "yesCampers": 6,
-      "noCampers": 61
+      "noCampers": 59
     },
     {
       "id": "197",
@@ -27,12 +27,12 @@
       "finish": "2026-12-19",
       "reg": "standard",
       "housing": "none",
-      "parents": 66,
-      "campers": 67,
+      "parents": 64,
+      "campers": 65,
       "yesParents": 6,
-      "noParents": 60,
+      "noParents": 58,
       "yesCampers": 6,
-      "noCampers": 61
+      "noCampers": 59
     },
     {
       "id": "200",
@@ -43,12 +43,12 @@
       "finish": "2026-12-23",
       "reg": "standard",
       "housing": "all",
-      "parents": 15,
-      "campers": 18,
+      "parents": 16,
+      "campers": 19,
       "yesParents": 1,
-      "noParents": 14,
+      "noParents": 15,
       "yesCampers": 1,
-      "noCampers": 17
+      "noCampers": 18
     },
     {
       "id": "200",
@@ -59,12 +59,12 @@
       "finish": "2026-12-23",
       "reg": "standard",
       "housing": "none",
-      "parents": 15,
-      "campers": 18,
+      "parents": 16,
+      "campers": 19,
       "yesParents": 1,
-      "noParents": 14,
+      "noParents": 15,
       "yesCampers": 1,
-      "noCampers": 17
+      "noCampers": 18
     },
     {
       "id": "195",
@@ -107,12 +107,12 @@
       "finish": "2026-12-22",
       "reg": "standard",
       "housing": "all",
-      "parents": 40,
-      "campers": 46,
+      "parents": 42,
+      "campers": 48,
       "yesParents": 0,
-      "noParents": 40,
+      "noParents": 42,
       "yesCampers": 0,
-      "noCampers": 46
+      "noCampers": 48
     },
     {
       "id": "208",
@@ -123,12 +123,12 @@
       "finish": "2026-12-22",
       "reg": "standard",
       "housing": "none",
-      "parents": 40,
-      "campers": 46,
+      "parents": 42,
+      "campers": 48,
       "yesParents": 0,
-      "noParents": 40,
+      "noParents": 42,
       "yesCampers": 0,
-      "noCampers": 46
+      "noCampers": 48
     },
     {
       "id": "224",
@@ -139,12 +139,12 @@
       "finish": "2026-12-23",
       "reg": "standard",
       "housing": "all",
-      "parents": 19,
-      "campers": 133,
+      "parents": 18,
+      "campers": 140,
       "yesParents": 0,
-      "noParents": 19,
+      "noParents": 18,
       "yesCampers": 0,
-      "noCampers": 133
+      "noCampers": 140
     },
     {
       "id": "224",
@@ -155,12 +155,12 @@
       "finish": "2026-12-23",
       "reg": "standard",
       "housing": "none",
-      "parents": 19,
-      "campers": 133,
+      "parents": 18,
+      "campers": 140,
       "yesParents": 0,
-      "noParents": 19,
+      "noParents": 18,
       "yesCampers": 0,
-      "noCampers": 133
+      "noCampers": 140
     },
     {
       "id": "201",
@@ -235,12 +235,12 @@
       "finish": "2026-12-28",
       "reg": "standard",
       "housing": "all",
-      "parents": 63,
-      "campers": 71,
-      "yesParents": 1,
-      "noParents": 62,
-      "yesCampers": 1,
-      "noCampers": 70
+      "parents": 65,
+      "campers": 73,
+      "yesParents": 2,
+      "noParents": 63,
+      "yesCampers": 2,
+      "noCampers": 71
     },
     {
       "id": "204",
@@ -251,12 +251,12 @@
       "finish": "2026-12-28",
       "reg": "standard",
       "housing": "none",
-      "parents": 63,
-      "campers": 71,
-      "yesParents": 1,
-      "noParents": 62,
-      "yesCampers": 1,
-      "noCampers": 70
+      "parents": 65,
+      "campers": 73,
+      "yesParents": 2,
+      "noParents": 63,
+      "yesCampers": 2,
+      "noCampers": 71
     },
     {
       "id": "209",
@@ -267,12 +267,12 @@
       "finish": "2026-12-29",
       "reg": "standard",
       "housing": "all",
-      "parents": 36,
-      "campers": 38,
+      "parents": 35,
+      "campers": 37,
       "yesParents": 2,
-      "noParents": 34,
+      "noParents": 33,
       "yesCampers": 2,
-      "noCampers": 36
+      "noCampers": 35
     },
     {
       "id": "209",
@@ -283,12 +283,12 @@
       "finish": "2026-12-29",
       "reg": "standard",
       "housing": "none",
-      "parents": 36,
-      "campers": 38,
+      "parents": 35,
+      "campers": 37,
       "yesParents": 2,
-      "noParents": 34,
+      "noParents": 33,
       "yesCampers": 2,
-      "noCampers": 36
+      "noCampers": 35
     },
     {
       "id": "205",
@@ -299,12 +299,12 @@
       "finish": "2026-12-29",
       "reg": "standard",
       "housing": "all",
-      "parents": 3,
-      "campers": 3,
+      "parents": 4,
+      "campers": 4,
       "yesParents": 1,
-      "noParents": 2,
+      "noParents": 3,
       "yesCampers": 1,
-      "noCampers": 2
+      "noCampers": 3
     },
     {
       "id": "205",
@@ -315,12 +315,12 @@
       "finish": "2026-12-29",
       "reg": "standard",
       "housing": "none",
-      "parents": 3,
-      "campers": 3,
+      "parents": 4,
+      "campers": 4,
       "yesParents": 1,
-      "noParents": 2,
+      "noParents": 3,
       "yesCampers": 1,
-      "noCampers": 2
+      "noCampers": 3
     },
     {
       "id": "194",
@@ -331,12 +331,12 @@
       "finish": "2027-01-02",
       "reg": "standard",
       "housing": "all",
-      "parents": 48,
-      "campers": 51,
+      "parents": 49,
+      "campers": 52,
       "yesParents": 1,
-      "noParents": 47,
+      "noParents": 48,
       "yesCampers": 1,
-      "noCampers": 50
+      "noCampers": 51
     },
     {
       "id": "194",
@@ -347,12 +347,12 @@
       "finish": "2027-01-02",
       "reg": "standard",
       "housing": "none",
-      "parents": 48,
-      "campers": 51,
+      "parents": 49,
+      "campers": 52,
       "yesParents": 1,
-      "noParents": 47,
+      "noParents": 48,
       "yesCampers": 1,
-      "noCampers": 50
+      "noCampers": 51
     },
     {
       "id": "212",
@@ -427,12 +427,12 @@
       "finish": "2027-01-06",
       "reg": "standard",
       "housing": "all",
-      "parents": 17,
-      "campers": 19,
+      "parents": 18,
+      "campers": 20,
       "yesParents": 0,
-      "noParents": 17,
+      "noParents": 18,
       "yesCampers": 0,
-      "noCampers": 19
+      "noCampers": 20
     },
     {
       "id": "203",
@@ -443,12 +443,12 @@
       "finish": "2027-01-06",
       "reg": "standard",
       "housing": "none",
-      "parents": 17,
-      "campers": 19,
+      "parents": 18,
+      "campers": 20,
       "yesParents": 0,
-      "noParents": 17,
+      "noParents": 18,
       "yesCampers": 0,
-      "noCampers": 19
+      "noCampers": 20
     },
     {
       "id": "203",
@@ -475,12 +475,12 @@
       "finish": "2027-01-25",
       "reg": "standard",
       "housing": "all",
-      "parents": 1,
-      "campers": 1,
+      "parents": 2,
+      "campers": 2,
       "yesParents": 0,
-      "noParents": 1,
+      "noParents": 2,
       "yesCampers": 0,
-      "noCampers": 1
+      "noCampers": 2
     },
     {
       "id": "221",
@@ -491,12 +491,12 @@
       "finish": "2027-01-25",
       "reg": "standard",
       "housing": "none",
-      "parents": 1,
-      "campers": 1,
+      "parents": 2,
+      "campers": 2,
       "yesParents": 0,
-      "noParents": 1,
+      "noParents": 2,
       "yesCampers": 0,
-      "noCampers": 1
+      "noCampers": 2
     },
     {
       "id": "220",
@@ -561,38 +561,6 @@
       "noParents": 2,
       "yesCampers": 0,
       "noCampers": 2
-    },
-    {
-      "id": "213",
-      "camp": "2027 Winter Discus Clinic 1 - Track & Field",
-      "sport": "Track and Field",
-      "season": "Track & Field Throwing Clinics",
-      "start": "2027-01-11",
-      "finish": "2027-02-17",
-      "reg": "standard",
-      "housing": "all",
-      "parents": 9,
-      "campers": 10,
-      "yesParents": 0,
-      "noParents": 9,
-      "yesCampers": 0,
-      "noCampers": 10
-    },
-    {
-      "id": "213",
-      "camp": "2027 Winter Discus Clinic 1 - Track & Field",
-      "sport": "Track and Field",
-      "season": "Track & Field Throwing Clinics",
-      "start": "2027-01-11",
-      "finish": "2027-02-17",
-      "reg": "standard",
-      "housing": "none",
-      "parents": 9,
-      "campers": 10,
-      "yesParents": 0,
-      "noParents": 9,
-      "yesCampers": 0,
-      "noCampers": 10
     },
     {
       "id": "213",
@@ -603,12 +571,44 @@
       "finish": "2027-02-17",
       "reg": "waitlist",
       "housing": "all",
-      "parents": 1,
-      "campers": 1,
+      "parents": 2,
+      "campers": 2,
       "yesParents": 0,
       "noParents": 0,
       "yesCampers": 0,
       "noCampers": 0
+    },
+    {
+      "id": "213",
+      "camp": "2027 Winter Discus Clinic 1 - Track & Field",
+      "sport": "Track and Field",
+      "season": "Track & Field Throwing Clinics",
+      "start": "2027-01-11",
+      "finish": "2027-02-17",
+      "reg": "standard",
+      "housing": "all",
+      "parents": 9,
+      "campers": 10,
+      "yesParents": 0,
+      "noParents": 9,
+      "yesCampers": 0,
+      "noCampers": 10
+    },
+    {
+      "id": "213",
+      "camp": "2027 Winter Discus Clinic 1 - Track & Field",
+      "sport": "Track and Field",
+      "season": "Track & Field Throwing Clinics",
+      "start": "2027-01-11",
+      "finish": "2027-02-17",
+      "reg": "standard",
+      "housing": "none",
+      "parents": 9,
+      "campers": 10,
+      "yesParents": 0,
+      "noParents": 9,
+      "yesCampers": 0,
+      "noCampers": 10
     },
     {
       "id": "214",
