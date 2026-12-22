@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21T02:15:53.401Z",
+  "asOf": "2026-12-22T02:15:53.142Z",
   "combinedLive": true,
   "rows": [
     {
@@ -43,12 +43,12 @@
       "finish": "2026-12-22",
       "reg": "standard",
       "housing": "all",
-      "parents": 59,
-      "campers": 67,
+      "parents": 62,
+      "campers": 70,
       "yesParents": 1,
-      "noParents": 58,
+      "noParents": 61,
       "yesCampers": 1,
-      "noCampers": 66
+      "noCampers": 69
     },
     {
       "id": "195",
@@ -59,12 +59,12 @@
       "finish": "2026-12-22",
       "reg": "standard",
       "housing": "none",
-      "parents": 59,
-      "campers": 67,
+      "parents": 62,
+      "campers": 70,
       "yesParents": 1,
-      "noParents": 58,
+      "noParents": 61,
       "yesCampers": 1,
-      "noCampers": 66
+      "noCampers": 69
     },
     {
       "id": "208",
@@ -108,11 +108,11 @@
       "reg": "standard",
       "housing": "all",
       "parents": 20,
-      "campers": 160,
+      "campers": 162,
       "yesParents": 0,
       "noParents": 20,
       "yesCampers": 0,
-      "noCampers": 160
+      "noCampers": 162
     },
     {
       "id": "224",
@@ -124,11 +124,11 @@
       "reg": "standard",
       "housing": "none",
       "parents": 20,
-      "campers": 160,
+      "campers": 162,
       "yesParents": 0,
       "noParents": 20,
       "yesCampers": 0,
-      "noCampers": 160
+      "noCampers": 162
     },
     {
       "id": "201",
@@ -171,11 +171,11 @@
       "finish": "2026-12-29",
       "reg": "standard",
       "housing": "all",
-      "parents": 18,
-      "campers": 19,
-      "yesParents": 1,
+      "parents": 19,
+      "campers": 20,
+      "yesParents": 2,
       "noParents": 17,
-      "yesCampers": 1,
+      "yesCampers": 2,
       "noCampers": 18
     },
     {
@@ -187,11 +187,11 @@
       "finish": "2026-12-29",
       "reg": "standard",
       "housing": "none",
-      "parents": 18,
-      "campers": 19,
-      "yesParents": 1,
+      "parents": 19,
+      "campers": 20,
+      "yesParents": 2,
       "noParents": 17,
-      "yesCampers": 1,
+      "yesCampers": 2,
       "noCampers": 18
     },
     {
@@ -395,12 +395,12 @@
       "finish": "2027-01-06",
       "reg": "standard",
       "housing": "all",
-      "parents": 18,
-      "campers": 20,
+      "parents": 19,
+      "campers": 21,
       "yesParents": 0,
-      "noParents": 18,
+      "noParents": 19,
       "yesCampers": 0,
-      "noCampers": 20
+      "noCampers": 21
     },
     {
       "id": "203",
@@ -411,12 +411,12 @@
       "finish": "2027-01-06",
       "reg": "standard",
       "housing": "none",
-      "parents": 18,
-      "campers": 20,
+      "parents": 19,
+      "campers": 21,
       "yesParents": 0,
-      "noParents": 18,
+      "noParents": 19,
       "yesCampers": 0,
-      "noCampers": 20
+      "noCampers": 21
     },
     {
       "id": "203",
@@ -507,12 +507,12 @@
       "finish": "2027-02-12",
       "reg": "standard",
       "housing": "all",
-      "parents": 2,
-      "campers": 2,
+      "parents": 3,
+      "campers": 3,
       "yesParents": 0,
-      "noParents": 2,
+      "noParents": 3,
       "yesCampers": 0,
-      "noCampers": 2
+      "noCampers": 3
     },
     {
       "id": "223",
@@ -523,12 +523,12 @@
       "finish": "2027-02-12",
       "reg": "standard",
       "housing": "none",
-      "parents": 2,
-      "campers": 2,
+      "parents": 3,
+      "campers": 3,
       "yesParents": 0,
-      "noParents": 2,
+      "noParents": 3,
       "yesCampers": 0,
-      "noCampers": 2
+      "noCampers": 3
     },
     {
       "id": "213",
