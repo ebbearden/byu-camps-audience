@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-22T02:15:53.142Z",
+  "asOf": "2026-12-23T02:15:57.311Z",
   "combinedLive": true,
   "rows": [
     {
@@ -35,70 +35,6 @@
       "noCampers": 18
     },
     {
-      "id": "195",
-      "camp": "Boys Lacrosse High School & Prospect Winter Camps - Grades 9-12",
-      "sport": "Lacrosse",
-      "season": "Winter LAX",
-      "start": "2026-12-21",
-      "finish": "2026-12-22",
-      "reg": "standard",
-      "housing": "all",
-      "parents": 62,
-      "campers": 70,
-      "yesParents": 1,
-      "noParents": 61,
-      "yesCampers": 1,
-      "noCampers": 69
-    },
-    {
-      "id": "195",
-      "camp": "Boys Lacrosse High School & Prospect Winter Camps - Grades 9-12",
-      "sport": "Lacrosse",
-      "season": "Winter LAX",
-      "start": "2026-12-21",
-      "finish": "2026-12-22",
-      "reg": "standard",
-      "housing": "none",
-      "parents": 62,
-      "campers": 70,
-      "yesParents": 1,
-      "noParents": 61,
-      "yesCampers": 1,
-      "noCampers": 69
-    },
-    {
-      "id": "208",
-      "camp": "Boys Lacrosse Winter Skills Camp - Grades K-8",
-      "sport": "Lacrosse",
-      "season": "Winter LAX",
-      "start": "2026-12-21",
-      "finish": "2026-12-22",
-      "reg": "standard",
-      "housing": "all",
-      "parents": 47,
-      "campers": 54,
-      "yesParents": 1,
-      "noParents": 46,
-      "yesCampers": 1,
-      "noCampers": 53
-    },
-    {
-      "id": "208",
-      "camp": "Boys Lacrosse Winter Skills Camp - Grades K-8",
-      "sport": "Lacrosse",
-      "season": "Winter LAX",
-      "start": "2026-12-21",
-      "finish": "2026-12-22",
-      "reg": "standard",
-      "housing": "none",
-      "parents": 47,
-      "campers": 54,
-      "yesParents": 1,
-      "noParents": 46,
-      "yesCampers": 1,
-      "noCampers": 53
-    },
-    {
       "id": "224",
       "camp": "2026 Winter Soccer Friendlies",
       "sport": "Soccer",
@@ -108,11 +44,11 @@
       "reg": "standard",
       "housing": "all",
       "parents": 20,
-      "campers": 162,
+      "campers": 172,
       "yesParents": 0,
       "noParents": 20,
       "yesCampers": 0,
-      "noCampers": 162
+      "noCampers": 172
     },
     {
       "id": "224",
@@ -124,11 +60,11 @@
       "reg": "standard",
       "housing": "none",
       "parents": 20,
-      "campers": 162,
+      "campers": 172,
       "yesParents": 0,
       "noParents": 20,
       "yesCampers": 0,
-      "noCampers": 162
+      "noCampers": 172
     },
     {
       "id": "201",
@@ -171,12 +107,12 @@
       "finish": "2026-12-29",
       "reg": "standard",
       "housing": "all",
-      "parents": 19,
-      "campers": 20,
+      "parents": 20,
+      "campers": 21,
       "yesParents": 2,
-      "noParents": 17,
+      "noParents": 18,
       "yesCampers": 2,
-      "noCampers": 18
+      "noCampers": 19
     },
     {
       "id": "206",
@@ -187,12 +123,12 @@
       "finish": "2026-12-29",
       "reg": "standard",
       "housing": "none",
-      "parents": 19,
-      "campers": 20,
+      "parents": 20,
+      "campers": 21,
       "yesParents": 2,
-      "noParents": 17,
+      "noParents": 18,
       "yesCampers": 2,
-      "noCampers": 18
+      "noCampers": 19
     },
     {
       "id": "204",
@@ -203,12 +139,12 @@
       "finish": "2026-12-28",
       "reg": "standard",
       "housing": "all",
-      "parents": 66,
-      "campers": 74,
+      "parents": 67,
+      "campers": 75,
       "yesParents": 2,
-      "noParents": 64,
+      "noParents": 65,
       "yesCampers": 2,
-      "noCampers": 72
+      "noCampers": 73
     },
     {
       "id": "204",
@@ -219,12 +155,12 @@
       "finish": "2026-12-28",
       "reg": "standard",
       "housing": "none",
-      "parents": 66,
-      "campers": 74,
+      "parents": 67,
+      "campers": 75,
       "yesParents": 2,
-      "noParents": 64,
+      "noParents": 65,
       "yesCampers": 2,
-      "noCampers": 72
+      "noCampers": 73
     },
     {
       "id": "209",
@@ -299,12 +235,12 @@
       "finish": "2027-01-02",
       "reg": "standard",
       "housing": "all",
-      "parents": 49,
-      "campers": 52,
+      "parents": 51,
+      "campers": 54,
       "yesParents": 1,
-      "noParents": 48,
+      "noParents": 50,
       "yesCampers": 1,
-      "noCampers": 51
+      "noCampers": 53
     },
     {
       "id": "194",
@@ -315,12 +251,12 @@
       "finish": "2027-01-02",
       "reg": "standard",
       "housing": "none",
-      "parents": 49,
-      "campers": 52,
+      "parents": 51,
+      "campers": 54,
       "yesParents": 1,
-      "noParents": 48,
+      "noParents": 50,
       "yesCampers": 1,
-      "noCampers": 51
+      "noCampers": 53
     },
     {
       "id": "212",
@@ -475,12 +411,12 @@
       "finish": "2027-01-25",
       "reg": "standard",
       "housing": "all",
-      "parents": 2,
-      "campers": 2,
+      "parents": 3,
+      "campers": 3,
       "yesParents": 0,
-      "noParents": 2,
+      "noParents": 3,
       "yesCampers": 0,
-      "noCampers": 2
+      "noCampers": 3
     },
     {
       "id": "220",
@@ -491,12 +427,12 @@
       "finish": "2027-01-25",
       "reg": "standard",
       "housing": "none",
-      "parents": 2,
-      "campers": 2,
+      "parents": 3,
+      "campers": 3,
       "yesParents": 0,
-      "noParents": 2,
+      "noParents": 3,
       "yesCampers": 0,
-      "noCampers": 2
+      "noCampers": 3
     },
     {
       "id": "223",
